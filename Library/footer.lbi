@@ -1,0 +1,29 @@
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">    <div class="container-fluid">
+      <div class="row">
+     <div class="col-md-4 text-center pt-3">
+      <h4>Contact us</h4>
+      <p>PO Box 16122, Admiali, Kerala, India</p>
+      <p>Email: cake4u1989@gmail.com<br>
+        Phone: +91 85908 03199<br>
+        Whatsap: +91 85908 03199
+        </p>
+     </div>
+<div  class="col-md-4 text-center pt-3">
+  <img src="../images/logo.png" alt="cake4u">
+</div>
+<div  class="col-md-4 text-center pt-3">
+  <h4>About Say</h4>
+  <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, specimen book.</p>
+
+</div>
+
+      </div>
+      <div class="text-center footersocilmedia pt-4">
+        <a class="nav-link" href="https://www.facebook.com/profile.php?id=100063885531864" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a class="nav-link" href="https://www.instagram.com/cake4u4u/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a class="nav-link" href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+      <div class="copright text-center pt-3">
+<p>Copyright © 2025 Cake4u – Design by <a href="https://quailmedia.com/" target="_blank">Quailmedia</a></p>
+      </div>
+    </div>

@@ -1,0 +1,52 @@
+<nav class="navbar navbar-expand-lg  py-0">
+      <a class="navbar-brand d-lg-none py-0 ms-4 me-0" href="#">
+       <img src="../images/adwai logo.png" alt="adwai">
+      </a>
+      <div class="offcanvas offcanvas-end " tabindex="-1" id="navbarOffcanvasLg" aria-labelledby="navbarOffcanvasLgLabel">
+        <div class="container-fluid navmain">
+          <div class="row flex-grow-1 p-4 p-lg-0">
+            <div class="d-flex d-lg-block col-lg-4 order-1 order-lg-2 text-lg-center">
+              <button type="button" class="d-lg-none border-0 bg-transparent p-0 ms-auto" data-bs-dismiss="offcanvas" aria-label="Cerrar">
+                <i class="fa-solid fa-close"></i>
+              </button>
+              <a class="navbar-brand d-none d-lg-block py-0 me-0" href="#">
+                <img src="images/adwai logo.png" alt="adwai">
+              </a>
+            </div>
+            <div class="col-lg-6 order-2 order-lg-2 ms-auto ms-lg-0">
+              <ul class="navbar-nav d-flex flex-column flex-lg-row">
+                <li class="nav-item ">
+                  <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#explore">Explore</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="http://journeys.adwai.com/">Sign In</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="http://journeys.adwai.com/login">Sign Up</a>
+                </li>
+              
+              </ul>
+            </div>
+            <div class="col-lg-2 order-3">
+              <ul class="navbar-nav d-flex flex-column flex-lg-row justify-content-lg-end">
+                <li class="nav-item  ">
+                  <a class="nav-link" href="https://www.facebook.com/adwaisolutions/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" ><i class="fab fa-instagram"></i></a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#"  ><i class="fab fa-youtube"></i></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarOffcanvasLg" aria-controls="navbarOffcanvasLg">
+      <i class="fa-solid fa-bars"></i>
+    </button>
